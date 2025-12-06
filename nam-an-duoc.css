@@ -1,0 +1,84 @@
+ body {
+      font-size: 20px;
+      background-image: url('images/background.jpg');
+      background-size: cover;
+      color: #3e2f1c;
+      font-family: Arial, sans-serif;
+ }
+
+.text {
+  margin-bottom: 30px;
+}
+.text h1{
+  font-size: 30px;
+}
+
+.mushroom-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  width: 100%;
+  margin: 20px;
+}
+
+.mushroom {
+  flex: 1;
+  max-width: 300px;
+  border: 2px solid #756356;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.mushroom img {
+   width: 100%;             /* ép ảnh phủ toàn bộ khung */
+  height: 100%;
+  object-fit: cover;       /* cắt ảnh để vừa khung */
+  border-radius: 8px;
+}
+
+.mushroom:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(230, 142, 87, 0.3);
+}
+
+/* Phần mô tả nằm chồng lên ảnh */
+.mushroom .info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 10px;
+  font-size: 12px;
+  opacity: 0;                 /* ẩn ban đầu */
+  transition: opacity 0.5s ease;
+}
+
+.mushroom:hover .info {
+  opacity: 1;                      /* hiện mô tả trên ảnh */
+}
+
+#dautrang {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none; /* ẩn ban đầu */
+  background-color: #5a3e2b;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#dautrang:hover {
+  background-color: #5e3708;
+  transform: scale(1.1);
+}
